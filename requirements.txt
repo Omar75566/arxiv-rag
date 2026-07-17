@@ -1,0 +1,17 @@
+fastapi>=0.115.0
+uvicorn[standard]>=0.34.0
+pydantic>=2.0
+pydantic-settings>=2.0
+qdrant-client>=1.13.0
+httpx>=0.28.0
+python-dotenv>=1.0
+python-multipart>=0.0.12
+arxiv==4.0.0
+langchain-text-splitters>=0.3.0
+ragas==0.4.3
+pymupdf>=1.24.0
+torch>=2.5.0
+transformers>=4.46.0
+datasets>=3.0.0
+langchain-ollama>=0.2.0
+langgraph>=1.2.1

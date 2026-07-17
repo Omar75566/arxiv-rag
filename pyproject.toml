@@ -1,0 +1,23 @@
+[project]
+name = "arxiv-rag-assistant"
+version = "0.1.0"
+description = "Multi-agent RAG system over arXiv papers"
+requires-python = ">=3.11"
+
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.34.0",
+    "pydantic>=2.0",
+    "pydantic-settings>=2.0",
+    "qdrant-client>=1.13.0",
+    "httpx>=0.28.0",
+    "python-dotenv>=1.0",
+    "python-multipart>=0.0.12",
+    "arxiv>=4.0.0",
+    "langchain-text-splitters>=0.3.0",
+    "langgraph>=1.2.1",
+]
+
+[build-system]
+requires = ["setuptools>=75.0"]
+build-backend = "setuptools.backends._legacy:_Backend"
