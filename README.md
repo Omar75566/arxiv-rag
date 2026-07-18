@@ -41,7 +41,7 @@ arxiv-rag/
 **Prerequisites:** Python 3.11+, Node.js 20+, Docker
 
 ```bash
-git clone <repo>
+git clone <https://github.com/Omar75566/arxiv-rag>
 cd arxiv-rag
 
 # Start infrastructure (Qdrant + Ollama)
